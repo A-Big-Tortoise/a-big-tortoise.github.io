@@ -1,0 +1,154 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[left=0.76in,right=0.76in,top=0.58in,bottom=0.58in]{geometry}
+\usepackage{fontspec}
+\setmainfont{Arial}[Ligatures=NoCommon]
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{accent}{HTML}{17365D}
+\hypersetup{
+  pdftitle={Jiayu Chen - Research Resume with Presentations},
+  pdfauthor={Jiayu Chen},
+  pdfsubject={Research resume},
+  pdfkeywords={physiological sensing, signal processing, machine learning, health monitoring}
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedright
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\urlstyle{same}
+
+\newcommand{\sectiontitle}[1]{%
+  \vspace{0.82em}%
+  {\fontsize{12.6}{14.1}\selectfont\bfseries\color{accent}\MakeUppercase{#1}}\par
+  \vspace{0.20em}%
+  {\color{accent}\hrule height 0.65pt}%
+  \vspace{0.44em}%
+}
+
+\newcommand{\entryhead}[1]{%
+  {\fontsize{10.7}{12.4}\selectfont #1}\par
+  \vspace{0.15em}%
+}
+
+\newenvironment{tightitems}{%
+  \begin{list}{\textbullet}{%
+    \setlength{\leftmargin}{1.20em}%
+    \setlength{\labelsep}{0.42em}%
+    \setlength{\itemsep}{0.22em}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\topsep}{0.20em}%
+    \setlength{\partopsep}{0pt}%
+  }%
+  \fontsize{10.35}{12.55}\selectfont
+}{\end{list}}
+
+\newenvironment{subitems}{%
+  \begin{list}{--}{%
+    \setlength{\leftmargin}{1.30em}%
+    \setlength{\labelsep}{0.38em}%
+    \setlength{\itemsep}{0.12em}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\topsep}{0.12em}%
+    \setlength{\partopsep}{0pt}%
+  }%
+}{\end{list}}
+
+\newcommand{\publication}[1]{%
+  {\fontsize{10}{11.9}\selectfont\hangindent=1.05em\hangafter=1\textbullet\hspace{0.42em}#1\par}%
+  \vspace{0.15em}%
+}
+
+\begin{document}
+
+\begin{center}
+  {\fontsize{23}{24}\selectfont\bfseries\color{accent} Jiayu Chen}\par
+  \vspace{0.22em}
+  {\fontsize{9.6}{11.1}\selectfont
+    Athens, GA \textbar{} (706) 247-3015 \textbar{}
+    \href{mailto:jiayu.chen@uga.edu}{Email: jiayu.chen@uga.edu} \textbar{}
+    \href{https://a-big-tortoise.github.io}{Personal Website: a-big-tortoise.github.io}
+  }\par
+  \vspace{0.12em}
+  {\fontsize{9.6}{11.1}\selectfont
+    \href{https://scholar.google.com/citations?user=RgvEBMkAAAAJ}{Google Scholar} \textbar{}
+    \href{https://orcid.org/0009-0003-0904-4114}{ORCID: 0009-0003-0904-4114}
+  }\par
+\end{center}
+\vspace{0.05em}
+
+\sectiontitle{Education}
+\entryhead{\textbf{University of Georgia} \textbar{} Athens, GA \textbar{} Aug 2024 - Present}
+\entryhead{Ph.D. in Electrical and Computer Engineering \textbar{} GPA: 4.0/4.0 \textbar{} Advisor: Prof. Wenzhan Song}
+\vspace{0.18em}
+\entryhead{\textbf{Hohai University} \textbar{} Nanjing, China \textbar{} Sep 2020 - May 2024}
+\entryhead{B.Eng. in Software Engineering \textbar{} GPA: 4.80/5.00}
+
+\sectiontitle{Selected Impacts}
+\begin{tightitems}
+  \item Rapidly prototyped a chair-based health monitoring system. MillerKnoll, one of the world's largest furniture manufacturers, purchased 15 units for a pilot now under evaluation after laboratory visits by multiple senior vice presidents.
+  \item Developed the core contactless respiration-monitoring algorithm for BedDot (G1), contributing to \href{https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253274}{FDA 510(k) clearance K253274} as a breathing-frequency monitor (June 2026). FDA validation covered 52 adults and reported a respiratory-rate MAE of 1.77 breaths/min.
+  \item U.S. patent application is filed for SeismoApnea, a contact-free bed-mounted geophone system for overnight apnea/hypopnea detection, total sleep time estimation, and sleep-apnea severity classification.
+\end{tightitems}
+
+\sectiontitle{Selected Publications}
+\publication{\textbf{J. Chen}, et al. \href{https://doi.org/10.1145/3770701}{\textit{SelfDenoiser: Self-supervised Seismic Signal Denoiser for Continuous and Contactless Cardiac Monitoring.}} \textit{Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (PACM IMWUT)}, 9(4), 2025. \textbf{[CORE A* \textbar{} CCF-A]}}
+\publication{Y. Song*, \textbf{J. Chen*}, et al. \href{https://doi.org/10.1145/3810211}{\textit{Contactless Sleep Apnea Detection with Bodyseismography.}} \textit{Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (PACM IMWUT)}, 10(2), 2026. \textbf{[CORE A* \textbar{} CCF-A]}}
+\publication{Y. Song*, \textbf{J. Chen*}, et al. \href{https://doi.org/10.1109/PerCom67906.2026.11524561}{\textit{Attention Feature Fusion with Cluster Contrastive Learning for Snoring and Breath-Holding Detection Using Seismic Sensing.}} \textit{IEEE International Conference on Pervasive Computing and Communications (PerCom)}, 2026. \textbf{[CORE A* \textbar{} CCF-B]}}
+\publication{Y. Song*, \textbf{J. Chen*}, et al. \href{https://cinc.org/2026/Program/accepted/285.html}{\textit{SeatVitals: Geophone-Based Unobtrusive Vital Sign Monitoring for Office Environments.}} Accepted, \textit{Computing in Cardiology (CinC)}, 2026.}
+{\fontsize{9.6}{11.1}\selectfont * Equal contribution.}\par
+
+\sectiontitle{Under Review}
+\publication{\textbf{Jiayu Chen}, Zixuan Zeng, Yingjian Song, Jiahui Li, Zhenlin An, Xiang Zhang, Fei Dou, Deepak Das, Bradley Phillips, and WenZhan Song. \textit{SeismoApnea: Bodyseismography-Based Overnight Sleep Apnea Monitoring and Apnea-Hypopnea Index Estimation.} Under review.}
+\publication{\textbf{Jiayu Chen}, Yida Zhang, Zixuan Zeng, Yuanyuan Zhang, Yingjian Song, Xinyu Shi, Xiao Yin, Bradley G. Phillips, Zhenlin An, Xiang Zhang, Fei Dou, and WenZhan Song. \textit{SeismoHRV: Rhythm Transfer from ECG for Robust Bodyseismography HRV Monitoring.} Under review.}
+\publication{\textbf{Jiayu Chen}, Yingjian Song, Zixuan Zeng, Yida Zhang, Yuanyuan Zhang, Yixuan Li, Bradley G. Phillips, Xiang Zhang, Fei Dou, Deepak Kumar Das, and Wenzhan Song. \textit{Contactless Snoring and Central Sleep Apnea Monitoring with BodySeismography: Attention Feature Fusion and Cluster-Level Contrastive Learning.} Under review.}
+
+\sectiontitle{Presentations}
+\publication{\textbf{Poster Presentation.} \textit{Body Seismography for Infant Vital Signs Monitoring.} Pediatric Healthcare Innovation Summit, Atlanta, GA, 2025.}
+\publication{\textbf{Conference Oral Presentation.} \textit{Contactless Bed-Based Bodyseismography for Sleep Staging and Sleep Apnea Monitoring.} HRX 2026 Innovation Summit, Atlanta, GA, 2026.}
+
+\newpage
+
+\begin{center}
+  {\fontsize{12.6}{14.2}\selectfont\bfseries\color{accent} Jiayu Chen \textbar{} Research Curriculum Vitae}\par
+\end{center}
+\vspace{-0.35em}
+
+\sectiontitle{Research Experience}
+\entryhead{\textbf{University of Georgia} \textbar{} Ph.D. \textbar{} Athens, GA \textbar{} Aug 2024 - Present}
+\begin{tightitems}
+  \item \textbf{Sleep Monitoring}
+    \begin{subitems}
+      \item \textbf{Respiration Rate:} Developed the core contactless respiratory-rate (RR) algorithm for FDA-cleared BedDot (G1). FDA validation covered 52 adults and reported a respiratory-rate MAE of 1.77 breaths/min.
+      \item \textbf{Sleep Respiratory Disorder:} Developed SeismoApnea, a contact-free tri-axial geophone system for overnight sleep-apnea monitoring that estimates total sleep time (TST), Apnea-Hypopnea Index (AHI), and four-class apnea severity. Across 80 overnight recordings, the system achieved an AHI ICC of 0.870 and a severity macro F1 of 73.11\%. FDA clearance is being pursued specifically for AHI estimation.
+    \end{subitems}
+  \item \textbf{Cardiovascular Monitoring}
+    \begin{subitems}
+      \item \textbf{\href{https://doi.org/10.1145/3770701}{SelfDenoiser}:} Developed and deployed a self-supervised temporal-spectral framework trained on 11,392 hours of ICU BCG recordings as the core denoising module for contactless cardiac monitoring; it is part of a filed FDA submission for HR monitoring.
+      \item \textbf{HRV:} Developed SeismoHRV by transferring rhythm knowledge from over 30,500 hours of public ECG to contactless HRV estimation. Across more than 7,100 hours of seismic data from 534 subjects, ECG pretraining reduced SDRR, RMSSD, and pRR50 errors by 43.5\%, 32.1\%, and 32.7\%, respectively.
+    \end{subitems}
+  \item \textbf{Office Health Monitoring:} MillerKnoll, one of the world's largest furniture manufacturers, purchased 15 units for a pilot now under evaluation after laboratory visits by multiple senior vice presidents. Developed a contactless vital-sign monitoring system for real-world office environments, achieving heart-rate and respiratory-rate MAEs of approximately 3.9 bpm and 2.4 breaths/min, with 88\% and 21\% temporal coverage, respectively.
+  \item \textbf{Infant Monitoring:} Data collection is underway at Children's Healthcare of Atlanta (CHOA) using a contactless tri-axis geophone system in bassinet, incubator, and crib settings. Preliminary signal-quality analysis demonstrates the feasibility of monitoring occupancy, heart rate, respiratory rate, sleep/wake states, and crying.
+\end{tightitems}
+
+\sectiontitle{Technical Skills}
+{\fontsize{10.25}{12.1}\selectfont
+  \textbf{Methods:} Self-Supervised Learning, Contrastive Learning, Time-Series Modeling, Signal Processing\par
+  \textbf{Frameworks:} PyTorch, scikit-learn, NumPy, SciPy, pandas\par
+  \textbf{Signals:} BCG/BSG, ECG, PPG\par
+  \textbf{Systems:} Real-Time Inference, MQTT, InfluxDB, Grafana, Linux\par
+  \textbf{Programming:} Python, C, SQL, LaTeX, Git\par
+}
+
+\sectiontitle{Honors and Service}
+{\fontsize{10.25}{12.1}\selectfont
+  \textbf{Honor:} National Scholarship of China (top 2\% of undergraduate students)\par
+  \textbf{Peer Review:} ACM IMWUT/UbiComp; IEEE Journal of Biomedical and Health Informatics (JBHI)\par
+  \textbf{Teaching:} Teaching Assistant, CSEE 8300: Principles of Cyber-Physical Systems\par
+}
+
+\end{document}
