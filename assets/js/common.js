@@ -1,19 +1,31 @@
 $(document).ready(function () {
   // add toggle functionality to abstract, award and bibtex buttons
+  function closeAll(entry, except) {
+    entry.find(".abstract.hidden.open, .award.hidden.open, .bibtex.hidden.open, .video-block.open").not(except).removeClass("open");
+  }
   $("a.abstract").click(function () {
-    $(this).parent().parent().find(".abstract.hidden").toggleClass("open");
-    $(this).parent().parent().find(".award.hidden.open").toggleClass("open");
-    $(this).parent().parent().find(".bibtex.hidden.open").toggleClass("open");
+    var entry = $(this).parent().parent();
+    var target = entry.find(".abstract.hidden.text-block");
+    closeAll(entry, target);
+    target.toggleClass("open");
+  });
+  $("a.video-btn").click(function () {
+    var entry = $(this).parent().parent();
+    var target = entry.find(".video-block");
+    closeAll(entry, target);
+    target.toggleClass("open");
   });
   $("a.award").click(function () {
-    $(this).parent().parent().find(".abstract.hidden.open").toggleClass("open");
-    $(this).parent().parent().find(".award.hidden").toggleClass("open");
-    $(this).parent().parent().find(".bibtex.hidden.open").toggleClass("open");
+    var entry = $(this).parent().parent();
+    var target = entry.find(".award.hidden");
+    closeAll(entry, target);
+    target.toggleClass("open");
   });
   $("a.bibtex").click(function () {
-    $(this).parent().parent().find(".abstract.hidden.open").toggleClass("open");
-    $(this).parent().parent().find(".award.hidden.open").toggleClass("open");
-    $(this).parent().parent().find(".bibtex.hidden").toggleClass("open");
+    var entry = $(this).parent().parent();
+    var target = entry.find(".bibtex.hidden");
+    closeAll(entry, target);
+    target.toggleClass("open");
   });
   $("a").removeClass("waves-effect waves-light");
 
