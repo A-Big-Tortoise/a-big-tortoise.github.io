@@ -1,0 +1,161 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[left=0.76in,right=0.76in,top=0.58in,bottom=0.58in]{geometry}
+\usepackage{fontspec}
+\directlua{
+  luaotfload.add_fallback("cjkreg", {"Hiragino Sans GB:mode=node"})
+  luaotfload.add_fallback("cjkbold", {"Hiragino Sans GB W6:mode=node"})
+}
+\setmainfont{Arial}[Ligatures=NoCommon, RawFeature={fallback=cjkreg},
+  BoldFont={Arial Bold}, BoldFeatures={RawFeature={fallback=cjkbold}},
+  ItalicFont={Arial Italic}, ItalicFeatures={RawFeature={fallback=cjkreg}},
+  BoldItalicFont={Arial Bold Italic}, BoldItalicFeatures={RawFeature={fallback=cjkbold}}]
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{accent}{HTML}{17365D}
+\hypersetup{
+  pdftitle={Jiayu Chen - 研究简历(中文版)},
+  pdfauthor={Jiayu Chen},
+  pdfsubject={Research resume},
+  pdfkeywords={physiological sensing, signal processing, machine learning, health monitoring}
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedright
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\urlstyle{same}
+
+\newcommand{\sectiontitle}[1]{%
+  \vspace{0.82em}%
+  {\fontsize{12.6}{14.1}\selectfont\bfseries\color{accent}#1}\par
+  \vspace{0.20em}%
+  {\color{accent}\hrule height 0.65pt}%
+  \vspace{0.44em}%
+}
+
+\newcommand{\entryhead}[1]{%
+  {\fontsize{10.7}{12.4}\selectfont #1}\par
+  \vspace{0.15em}%
+}
+
+\newenvironment{tightitems}{%
+  \begin{list}{\textbullet}{%
+    \setlength{\leftmargin}{1.20em}%
+    \setlength{\labelsep}{0.42em}%
+    \setlength{\itemsep}{0.22em}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\topsep}{0.20em}%
+    \setlength{\partopsep}{0pt}%
+  }%
+  \fontsize{10.35}{12.55}\selectfont
+}{\end{list}}
+
+\newenvironment{subitems}{%
+  \begin{list}{--}{%
+    \setlength{\leftmargin}{1.30em}%
+    \setlength{\labelsep}{0.38em}%
+    \setlength{\itemsep}{0.12em}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\topsep}{0.12em}%
+    \setlength{\partopsep}{0pt}%
+  }%
+}{\end{list}}
+
+\newcommand{\publication}[1]{%
+  {\fontsize{10}{11.9}\selectfont\hangindent=1.05em\hangafter=1\textbullet\hspace{0.42em}#1\par}%
+  \vspace{0.15em}%
+}
+
+\begin{document}
+
+\begin{center}
+  {\fontsize{23}{24}\selectfont\bfseries\color{accent} 陈\hspace{0pt}伽\hspace{0pt}宇\hspace{0pt} Jiayu Chen}\par
+  \vspace{0.22em}
+  {\fontsize{9.6}{11.1}\selectfont
+    美\hspace{0pt}国\hspace{0pt}佐\hspace{0pt}治\hspace{0pt}亚\hspace{0pt}州\hspace{0pt}雅\hspace{0pt}典\hspace{0pt}市\hspace{0pt} \textbar{} (706) 247-3015 \textbar{}
+    \href{mailto:jiayu.chen@uga.edu}{邮\hspace{0pt}箱：\hspace{0pt}jiayu.chen@uga.edu} \textbar{}
+    \href{https://a-big-tortoise.github.io}{个\hspace{0pt}人\hspace{0pt}主\hspace{0pt}页：\hspace{0pt} a-big-tortoise.github.io}
+  }\par
+  \vspace{0.12em}
+  {\fontsize{9.6}{11.1}\selectfont
+    \href{https://scholar.google.com/citations?user=RgvEBMkAAAAJ}{谷\hspace{0pt}歌\hspace{0pt}学\hspace{0pt}术\hspace{0pt}} \textbar{}
+    \href{https://orcid.org/0009-0003-0904-4114}{ORCID: 0009-0003-0904-4114}
+  }\par
+\end{center}
+\vspace{0.05em}
+
+\sectiontitle{教\hspace{0pt}育\hspace{0pt}背\hspace{0pt}景\hspace{0pt}}
+\entryhead{\textbf{佐\hspace{0pt}治\hspace{0pt}亚\hspace{0pt}大\hspace{0pt}学\hspace{0pt}} \textbar{} 美\hspace{0pt}国\hspace{0pt}佐\hspace{0pt}治\hspace{0pt}亚\hspace{0pt}州\hspace{0pt}雅\hspace{0pt}典\hspace{0pt}市\hspace{0pt} \textbar{} 2024年\hspace{0pt}8月\hspace{0pt} - 至\hspace{0pt}今\hspace{0pt}}
+\entryhead{电\hspace{0pt}气\hspace{0pt}与\hspace{0pt}计\hspace{0pt}算\hspace{0pt}机\hspace{0pt}工\hspace{0pt}程\hspace{0pt}博\hspace{0pt}士\hspace{0pt} \textbar{} GPA:4.0/4.0 \textbar{} 导\hspace{0pt}师：\hspace{0pt}Wenzhan Song 教\hspace{0pt}授\hspace{0pt}}
+\vspace{0.18em}
+\entryhead{\textbf{河\hspace{0pt}海\hspace{0pt}大\hspace{0pt}学\hspace{0pt}} \textbar{} 中\hspace{0pt}国\hspace{0pt}南\hspace{0pt}京\hspace{0pt} \textbar{} 2020年\hspace{0pt}9月\hspace{0pt} - 2024年\hspace{0pt}5月\hspace{0pt}}
+\entryhead{软\hspace{0pt}件\hspace{0pt}工\hspace{0pt}程\hspace{0pt}学\hspace{0pt}士\hspace{0pt} \textbar{} GPA:4.80/5.00}
+
+\sectiontitle{主\hspace{0pt}要\hspace{0pt}成\hspace{0pt}果\hspace{0pt}}
+\begin{tightitems}
+  \item 快\hspace{0pt}速\hspace{0pt}研\hspace{0pt}制\hspace{0pt}了\hspace{0pt}基\hspace{0pt}于\hspace{0pt}座\hspace{0pt}椅\hspace{0pt}的\hspace{0pt}健\hspace{0pt}康\hspace{0pt}监\hspace{0pt}测\hspace{0pt}系\hspace{0pt}统。\hspace{0pt}全\hspace{0pt}球\hspace{0pt}最\hspace{0pt}大\hspace{0pt}的\hspace{0pt}家\hspace{0pt}具\hspace{0pt}制\hspace{0pt}造\hspace{0pt}商\hspace{0pt}之\hspace{0pt}一\hspace{0pt} MillerKnoll 在\hspace{0pt}多\hspace{0pt}位\hspace{0pt}高\hspace{0pt}级\hspace{0pt}副\hspace{0pt}总\hspace{0pt}裁\hspace{0pt}到\hspace{0pt}访\hspace{0pt}实\hspace{0pt}验\hspace{0pt}室\hspace{0pt}后，\hspace{0pt}采\hspace{0pt}购\hspace{0pt}了\hspace{0pt} 15 台\hspace{0pt}用\hspace{0pt}于\hspace{0pt}试\hspace{0pt}点，\hspace{0pt}目\hspace{0pt}前\hspace{0pt}正\hspace{0pt}在\hspace{0pt}评\hspace{0pt}估\hspace{0pt}中。\hspace{0pt}
+  \item 负\hspace{0pt}责\hspace{0pt} BedDot (G1) 的\hspace{0pt}核\hspace{0pt}心\hspace{0pt}非\hspace{0pt}接\hspace{0pt}触\hspace{0pt}式\hspace{0pt}呼\hspace{0pt}吸\hspace{0pt}监\hspace{0pt}测\hspace{0pt}算\hspace{0pt}法，\hspace{0pt}助\hspace{0pt}力\hspace{0pt}其\hspace{0pt}作\hspace{0pt}为\hspace{0pt}呼\hspace{0pt}吸\hspace{0pt}频\hspace{0pt}率\hspace{0pt}监\hspace{0pt}测\hspace{0pt}仪\hspace{0pt}获\hspace{0pt}得\hspace{0pt} \href{https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253274}{FDA 510(k) 认\hspace{0pt}证\hspace{0pt} K253274}(2026年\hspace{0pt}6月\hspace{0pt})。\hspace{0pt}FDA 验\hspace{0pt}证\hspace{0pt}覆\hspace{0pt}盖\hspace{0pt} 52 名\hspace{0pt}成\hspace{0pt}年\hspace{0pt}人，\hspace{0pt}呼\hspace{0pt}吸\hspace{0pt}率\hspace{0pt}平\hspace{0pt}均\hspace{0pt}绝\hspace{0pt}对\hspace{0pt}误\hspace{0pt}差\hspace{0pt}(MAE)为\hspace{0pt} 1.77 次\hspace{0pt}/分\hspace{0pt}钟。\hspace{0pt}
+  \item 已\hspace{0pt}就\hspace{0pt} SeismoApnea 提\hspace{0pt}交\hspace{0pt}美\hspace{0pt}国\hspace{0pt}专\hspace{0pt}利\hspace{0pt}申\hspace{0pt}请。\hspace{0pt}这\hspace{0pt}是\hspace{0pt}一\hspace{0pt}种\hspace{0pt}安\hspace{0pt}装\hspace{0pt}于\hspace{0pt}床\hspace{0pt}下\hspace{0pt}的\hspace{0pt}非\hspace{0pt}接\hspace{0pt}触\hspace{0pt}式\hspace{0pt}地\hspace{0pt}震\hspace{0pt}检\hspace{0pt}波\hspace{0pt}器\hspace{0pt}系\hspace{0pt}统，\hspace{0pt}用\hspace{0pt}于\hspace{0pt}整\hspace{0pt}夜\hspace{0pt}呼\hspace{0pt}吸\hspace{0pt}暂\hspace{0pt}停\hspace{0pt}/低\hspace{0pt}通\hspace{0pt}气\hspace{0pt}检\hspace{0pt}测、\hspace{0pt}总\hspace{0pt}睡\hspace{0pt}眠\hspace{0pt}时\hspace{0pt}间\hspace{0pt}估\hspace{0pt}计\hspace{0pt}和\hspace{0pt}睡\hspace{0pt}眠\hspace{0pt}呼\hspace{0pt}吸\hspace{0pt}暂\hspace{0pt}停\hspace{0pt}严\hspace{0pt}重\hspace{0pt}程\hspace{0pt}度\hspace{0pt}分\hspace{0pt}级。\hspace{0pt}
+\end{tightitems}
+
+\sectiontitle{代\hspace{0pt}表\hspace{0pt}性\hspace{0pt}论\hspace{0pt}文\hspace{0pt}}
+\publication{\textbf{J. Chen}, et al. \href{https://doi.org/10.1145/3770701}{\textit{SelfDenoiser: Self-supervised Seismic Signal Denoiser for Continuous and Contactless Cardiac Monitoring.}} \textit{Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (PACM IMWUT)}, 9(4), 2025. \textbf{[CORE A* \textbar{} CCF-A]}}
+\publication{Y. Song*, \textbf{J. Chen*}, et al. \href{https://doi.org/10.1145/3810211}{\textit{Contactless Sleep Apnea Detection with Bodyseismography.}} \textit{Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (PACM IMWUT)}, 10(2), 2026. \textbf{[CORE A* \textbar{} CCF-A]}}
+\publication{Y. Song*, \textbf{J. Chen*}, et al. \href{https://doi.org/10.1109/PerCom67906.2026.11524561}{\textit{Attention Feature Fusion with Cluster Contrastive Learning for Snoring and Breath-Holding Detection Using Seismic Sensing.}} \textit{IEEE International Conference on Pervasive Computing and Communications (PerCom)}, 2026. \textbf{[CORE A* \textbar{} CCF-B]}}
+\publication{Y. Song*, \textbf{J. Chen*}, et al. \href{https://cinc.org/2026/Program/accepted/285.html}{\textit{SeatVitals: Geophone-Based Unobtrusive Vital Sign Monitoring for Office Environments.}} 已\hspace{0pt}接\hspace{0pt}收，\hspace{0pt}\textit{Computing in Cardiology (CinC)}, 2026.}
+{\fontsize{9.6}{11.1}\selectfont * 共\hspace{0pt}同\hspace{0pt}第\hspace{0pt}一\hspace{0pt}作\hspace{0pt}者。\hspace{0pt}}\par
+
+\sectiontitle{在\hspace{0pt}投\hspace{0pt}论\hspace{0pt}文\hspace{0pt}}
+\publication{\textbf{Jiayu Chen}, Zixuan Zeng, Yingjian Song, Jiahui Li, Zhenlin An, Xiang Zhang, Fei Dou, Deepak Das, Bradley Phillips, and WenZhan Song. \textit{SeismoApnea: Bodyseismography-Based Overnight Sleep Apnea Monitoring and Apnea-Hypopnea Index Estimation.} 在\hspace{0pt}投。\hspace{0pt}}
+\publication{\textbf{Jiayu Chen}, Yida Zhang, Zixuan Zeng, Yuanyuan Zhang, Yingjian Song, Xinyu Shi, Xiao Yin, Bradley G. Phillips, Zhenlin An, Xiang Zhang, Fei Dou, and WenZhan Song. \textit{SeismoHRV: Rhythm Transfer from ECG for Robust Bodyseismography HRV Monitoring.} 在\hspace{0pt}投。\hspace{0pt}}
+\publication{\textbf{Jiayu Chen}, Yingjian Song, Zixuan Zeng, Yida Zhang, Yuanyuan Zhang, Yixuan Li, Bradley G. Phillips, Xiang Zhang, Fei Dou, Deepak Kumar Das, and Wenzhan Song. \textit{Contactless Snoring and Central Sleep Apnea Monitoring with BodySeismography: Attention Feature Fusion and Cluster-Level Contrastive Learning.} 在\hspace{0pt}投。\hspace{0pt}}
+
+\sectiontitle{学\hspace{0pt}术\hspace{0pt}报\hspace{0pt}告\hspace{0pt}}
+\publication{\textbf{海\hspace{0pt}报\hspace{0pt}展\hspace{0pt}示。\hspace{0pt}} \textit{Body Seismography for Infant Vital Signs Monitoring.} Pediatric Healthcare Innovation Summit,美\hspace{0pt}国\hspace{0pt}亚\hspace{0pt}特\hspace{0pt}兰\hspace{0pt}大，\hspace{0pt}2025年。\hspace{0pt}}
+\publication{\textbf{会\hspace{0pt}议\hspace{0pt}口\hspace{0pt}头\hspace{0pt}报\hspace{0pt}告。\hspace{0pt}} \textit{Contactless Bed-Based Bodyseismography for Sleep Staging and Sleep Apnea Monitoring.} HRX 2026 Innovation Summit,美\hspace{0pt}国\hspace{0pt}亚\hspace{0pt}特\hspace{0pt}兰\hspace{0pt}大，\hspace{0pt}2026年。\hspace{0pt}}
+
+\newpage
+
+\begin{center}
+  {\fontsize{12.6}{14.2}\selectfont\bfseries\color{accent} 陈\hspace{0pt}伽\hspace{0pt}宇\hspace{0pt} \textbar{} 研\hspace{0pt}究\hspace{0pt}简\hspace{0pt}历\hspace{0pt}}\par
+\end{center}
+\vspace{-0.35em}
+
+\sectiontitle{研\hspace{0pt}究\hspace{0pt}经\hspace{0pt}历\hspace{0pt}}
+\entryhead{\textbf{佐\hspace{0pt}治\hspace{0pt}亚\hspace{0pt}大\hspace{0pt}学\hspace{0pt}} \textbar{} 博\hspace{0pt}士\hspace{0pt}研\hspace{0pt}究\hspace{0pt}生\hspace{0pt} \textbar{} 美\hspace{0pt}国\hspace{0pt}佐\hspace{0pt}治\hspace{0pt}亚\hspace{0pt}州\hspace{0pt}雅\hspace{0pt}典\hspace{0pt}市\hspace{0pt} \textbar{} 2024年\hspace{0pt}8月\hspace{0pt} - 至\hspace{0pt}今\hspace{0pt}}
+\begin{tightitems}
+  \item \textbf{睡\hspace{0pt}眠\hspace{0pt}监\hspace{0pt}测\hspace{0pt}}
+    \begin{subitems}
+      \item \textbf{呼\hspace{0pt}吸\hspace{0pt}率：\hspace{0pt}}负\hspace{0pt}责\hspace{0pt}已\hspace{0pt}获\hspace{0pt} FDA 认\hspace{0pt}证\hspace{0pt}的\hspace{0pt} BedDot (G1) 的\hspace{0pt}核\hspace{0pt}心\hspace{0pt}非\hspace{0pt}接\hspace{0pt}触\hspace{0pt}式\hspace{0pt}呼\hspace{0pt}吸\hspace{0pt}率\hspace{0pt}(RR)算\hspace{0pt}法。\hspace{0pt}FDA 验\hspace{0pt}证\hspace{0pt}覆\hspace{0pt}盖\hspace{0pt} 52 名\hspace{0pt}成\hspace{0pt}年\hspace{0pt}人，\hspace{0pt}呼\hspace{0pt}吸\hspace{0pt}率\hspace{0pt} MAE 为\hspace{0pt} 1.77 次\hspace{0pt}/分\hspace{0pt}钟。\hspace{0pt}
+      \item \textbf{睡\hspace{0pt}眠\hspace{0pt}呼\hspace{0pt}吸\hspace{0pt}障\hspace{0pt}碍：\hspace{0pt}}研\hspace{0pt}发\hspace{0pt} SeismoApnea,一\hspace{0pt}种\hspace{0pt}用\hspace{0pt}于\hspace{0pt}整\hspace{0pt}夜\hspace{0pt}睡\hspace{0pt}眠\hspace{0pt}呼\hspace{0pt}吸\hspace{0pt}暂\hspace{0pt}停\hspace{0pt}监\hspace{0pt}测\hspace{0pt}的\hspace{0pt}非\hspace{0pt}接\hspace{0pt}触\hspace{0pt}式\hspace{0pt}三\hspace{0pt}轴\hspace{0pt}地\hspace{0pt}震\hspace{0pt}检\hspace{0pt}波\hspace{0pt}器\hspace{0pt}系\hspace{0pt}统，\hspace{0pt}可\hspace{0pt}估\hspace{0pt}计\hspace{0pt}总\hspace{0pt}睡\hspace{0pt}眠\hspace{0pt}时\hspace{0pt}间\hspace{0pt}(TST)、\hspace{0pt}呼\hspace{0pt}吸\hspace{0pt}暂\hspace{0pt}停\hspace{0pt}低\hspace{0pt}通\hspace{0pt}气\hspace{0pt}指\hspace{0pt}数\hspace{0pt}(AHI)及\hspace{0pt}四\hspace{0pt}级\hspace{0pt}呼\hspace{0pt}吸\hspace{0pt}暂\hspace{0pt}停\hspace{0pt}严\hspace{0pt}重\hspace{0pt}程\hspace{0pt}度。\hspace{0pt}在\hspace{0pt} 80 次\hspace{0pt}整\hspace{0pt}夜\hspace{0pt}记\hspace{0pt}录\hspace{0pt}上，\hspace{0pt}AHI 的\hspace{0pt} ICC 达\hspace{0pt} 0.870,严\hspace{0pt}重\hspace{0pt}程\hspace{0pt}度\hspace{0pt}分\hspace{0pt}级\hspace{0pt}的\hspace{0pt} macro F1 为\hspace{0pt} 73.11\%。\hspace{0pt}目\hspace{0pt}前\hspace{0pt}正\hspace{0pt}专\hspace{0pt}门\hspace{0pt}针\hspace{0pt}对\hspace{0pt} AHI 估\hspace{0pt}计\hspace{0pt}申\hspace{0pt}请\hspace{0pt} FDA 认\hspace{0pt}证。\hspace{0pt}
+    \end{subitems}
+  \item \textbf{心\hspace{0pt}血\hspace{0pt}管\hspace{0pt}监\hspace{0pt}测\hspace{0pt}}
+    \begin{subitems}
+      \item \textbf{\href{https://doi.org/10.1145/3770701}{SelfDenoiser}：\hspace{0pt}} 研\hspace{0pt}发\hspace{0pt}并\hspace{0pt}部\hspace{0pt}署\hspace{0pt}了\hspace{0pt}基\hspace{0pt}于\hspace{0pt} 11,392 小\hspace{0pt}时\hspace{0pt} ICU 心\hspace{0pt}冲\hspace{0pt}击\hspace{0pt}图\hspace{0pt}(BCG)记\hspace{0pt}录\hspace{0pt}训\hspace{0pt}练\hspace{0pt}的\hspace{0pt}自\hspace{0pt}监\hspace{0pt}督\hspace{0pt}时\hspace{0pt}频\hspace{0pt}框\hspace{0pt}架，\hspace{0pt}作\hspace{0pt}为\hspace{0pt}非\hspace{0pt}接\hspace{0pt}触\hspace{0pt}式\hspace{0pt}心\hspace{0pt}脏\hspace{0pt}监\hspace{0pt}测\hspace{0pt}的\hspace{0pt}核\hspace{0pt}心\hspace{0pt}去\hspace{0pt}噪\hspace{0pt}模\hspace{0pt}块\hspace{0pt};该\hspace{0pt}模\hspace{0pt}块\hspace{0pt}是\hspace{0pt}已\hspace{0pt}提\hspace{0pt}交\hspace{0pt}的\hspace{0pt}心\hspace{0pt}率\hspace{0pt}监\hspace{0pt}测\hspace{0pt} FDA 申\hspace{0pt}请\hspace{0pt}的\hspace{0pt}一\hspace{0pt}部\hspace{0pt}分。\hspace{0pt}
+      \item \textbf{HRV:} 研\hspace{0pt}发\hspace{0pt} SeismoHRV,将\hspace{0pt}超\hspace{0pt}过\hspace{0pt} 30,500 小\hspace{0pt}时\hspace{0pt}公\hspace{0pt}开\hspace{0pt}心\hspace{0pt}电\hspace{0pt}(ECG)数\hspace{0pt}据\hspace{0pt}中\hspace{0pt}的\hspace{0pt}节\hspace{0pt}律\hspace{0pt}知\hspace{0pt}识\hspace{0pt}迁\hspace{0pt}移\hspace{0pt}到\hspace{0pt}非\hspace{0pt}接\hspace{0pt}触\hspace{0pt}式\hspace{0pt} HRV 估\hspace{0pt}计。\hspace{0pt}在\hspace{0pt}来\hspace{0pt}自\hspace{0pt} 534 名\hspace{0pt}受\hspace{0pt}试\hspace{0pt}者\hspace{0pt}的\hspace{0pt}超\hspace{0pt}过\hspace{0pt} 7,100 小\hspace{0pt}时\hspace{0pt}地\hspace{0pt}震\hspace{0pt}信\hspace{0pt}号\hspace{0pt}数\hspace{0pt}据\hspace{0pt}上，\hspace{0pt}ECG 预\hspace{0pt}训\hspace{0pt}练\hspace{0pt}使\hspace{0pt} SDRR、\hspace{0pt}RMSSD 和\hspace{0pt} pRR50 的\hspace{0pt}误\hspace{0pt}差\hspace{0pt}分\hspace{0pt}别\hspace{0pt}降\hspace{0pt}低\hspace{0pt} 43.5\%、\hspace{0pt}32.1\% 和\hspace{0pt} 32.7\%。\hspace{0pt}
+    \end{subitems}
+  \item \textbf{办\hspace{0pt}公\hspace{0pt}场\hspace{0pt}景\hspace{0pt}健\hspace{0pt}康\hspace{0pt}监\hspace{0pt}测：\hspace{0pt}}全\hspace{0pt}球\hspace{0pt}最\hspace{0pt}大\hspace{0pt}的\hspace{0pt}家\hspace{0pt}具\hspace{0pt}制\hspace{0pt}造\hspace{0pt}商\hspace{0pt}之\hspace{0pt}一\hspace{0pt} MillerKnoll 在\hspace{0pt}多\hspace{0pt}位\hspace{0pt}高\hspace{0pt}级\hspace{0pt}副\hspace{0pt}总\hspace{0pt}裁\hspace{0pt}到\hspace{0pt}访\hspace{0pt}实\hspace{0pt}验\hspace{0pt}室\hspace{0pt}后，\hspace{0pt}采\hspace{0pt}购\hspace{0pt}了\hspace{0pt} 15 台\hspace{0pt}用\hspace{0pt}于\hspace{0pt}试\hspace{0pt}点，\hspace{0pt}目\hspace{0pt}前\hspace{0pt}正\hspace{0pt}在\hspace{0pt}评\hspace{0pt}估\hspace{0pt}中。\hspace{0pt}为\hspace{0pt}真\hspace{0pt}实\hspace{0pt}办\hspace{0pt}公\hspace{0pt}环\hspace{0pt}境\hspace{0pt}研\hspace{0pt}发\hspace{0pt}了\hspace{0pt}非\hspace{0pt}接\hspace{0pt}触\hspace{0pt}式\hspace{0pt}生\hspace{0pt}命\hspace{0pt}体\hspace{0pt}征\hspace{0pt}监\hspace{0pt}测\hspace{0pt}系\hspace{0pt}统，\hspace{0pt}心\hspace{0pt}率\hspace{0pt}和\hspace{0pt}呼\hspace{0pt}吸\hspace{0pt}率\hspace{0pt}的\hspace{0pt} MAE 分\hspace{0pt}别\hspace{0pt}约\hspace{0pt}为\hspace{0pt} 3.9 次\hspace{0pt}/分\hspace{0pt}钟\hspace{0pt}和\hspace{0pt} 2.4 次\hspace{0pt}/分\hspace{0pt}钟，\hspace{0pt}时\hspace{0pt}间\hspace{0pt}覆\hspace{0pt}盖\hspace{0pt}率\hspace{0pt}分\hspace{0pt}别\hspace{0pt}为\hspace{0pt} 88\% 和\hspace{0pt} 21\%。\hspace{0pt}
+  \item \textbf{婴\hspace{0pt}儿\hspace{0pt}监\hspace{0pt}测：\hspace{0pt}}正\hspace{0pt}在\hspace{0pt}亚\hspace{0pt}特\hspace{0pt}兰\hspace{0pt}大\hspace{0pt}儿\hspace{0pt}童\hspace{0pt}医\hspace{0pt}疗\hspace{0pt}中\hspace{0pt}心\hspace{0pt}(CHOA)使\hspace{0pt}用\hspace{0pt}非\hspace{0pt}接\hspace{0pt}触\hspace{0pt}式\hspace{0pt}三\hspace{0pt}轴\hspace{0pt}地\hspace{0pt}震\hspace{0pt}检\hspace{0pt}波\hspace{0pt}器\hspace{0pt}系\hspace{0pt}统，\hspace{0pt}在\hspace{0pt}摇\hspace{0pt}篮、\hspace{0pt}保\hspace{0pt}温\hspace{0pt}箱\hspace{0pt}和\hspace{0pt}婴\hspace{0pt}儿\hspace{0pt}床\hspace{0pt}场\hspace{0pt}景\hspace{0pt}下\hspace{0pt}采\hspace{0pt}集\hspace{0pt}数\hspace{0pt}据。\hspace{0pt}初\hspace{0pt}步\hspace{0pt}信\hspace{0pt}号\hspace{0pt}质\hspace{0pt}量\hspace{0pt}分\hspace{0pt}析\hspace{0pt}表\hspace{0pt}明，\hspace{0pt}监\hspace{0pt}测\hspace{0pt}有\hspace{0pt}无\hspace{0pt}婴\hspace{0pt}儿、\hspace{0pt}心\hspace{0pt}率、\hspace{0pt}呼\hspace{0pt}吸\hspace{0pt}率、\hspace{0pt}睡\hspace{0pt}眠\hspace{0pt}/清\hspace{0pt}醒\hspace{0pt}状\hspace{0pt}态\hspace{0pt}和\hspace{0pt}哭\hspace{0pt}闹\hspace{0pt}是\hspace{0pt}可\hspace{0pt}行\hspace{0pt}的。\hspace{0pt}
+\end{tightitems}
+
+\sectiontitle{技\hspace{0pt}术\hspace{0pt}技\hspace{0pt}能\hspace{0pt}}
+{\fontsize{10.25}{12.1}\selectfont
+  \textbf{方\hspace{0pt}法：\hspace{0pt}}自\hspace{0pt}监\hspace{0pt}督\hspace{0pt}学\hspace{0pt}习、\hspace{0pt}对\hspace{0pt}比\hspace{0pt}学\hspace{0pt}习、\hspace{0pt}时\hspace{0pt}间\hspace{0pt}序\hspace{0pt}列\hspace{0pt}建\hspace{0pt}模、\hspace{0pt}信\hspace{0pt}号\hspace{0pt}处\hspace{0pt}理\hspace{0pt}\par
+  \textbf{框\hspace{0pt}架：\hspace{0pt}} PyTorch, scikit-learn, NumPy, SciPy, pandas\par
+  \textbf{信\hspace{0pt}号：\hspace{0pt}}BCG/BSG, ECG, PPG\par
+  \textbf{系\hspace{0pt}统：\hspace{0pt}}实\hspace{0pt}时\hspace{0pt}推\hspace{0pt}理，\hspace{0pt} MQTT, InfluxDB, Grafana, Linux\par
+  \textbf{编\hspace{0pt}程：\hspace{0pt}} Python, C, SQL, LaTeX, Git\par
+}
+
+\sectiontitle{荣\hspace{0pt}誉\hspace{0pt}与\hspace{0pt}学\hspace{0pt}术\hspace{0pt}服\hspace{0pt}务\hspace{0pt}}
+{\fontsize{10.25}{12.1}\selectfont
+  \textbf{荣\hspace{0pt}誉：\hspace{0pt}}国\hspace{0pt}家\hspace{0pt}奖\hspace{0pt}学\hspace{0pt}金\hspace{0pt}(本\hspace{0pt}科\hspace{0pt}生\hspace{0pt}前\hspace{0pt} 2\%)\par
+  \textbf{审\hspace{0pt}稿：\hspace{0pt}}ACM IMWUT/UbiComp;IEEE Journal of Biomedical and Health Informatics (JBHI)\par
+  \textbf{教\hspace{0pt}学：\hspace{0pt}}助\hspace{0pt}教，\hspace{0pt}CSEE 8300:信\hspace{0pt}息\hspace{0pt}物\hspace{0pt}理\hspace{0pt}系\hspace{0pt}统\hspace{0pt}原\hspace{0pt}理\hspace{0pt}\par
+}
+
+\end{document}
